@@ -42,4 +42,6 @@ python recon_scripts/compare_t2_mapping.py
 python recon_scripts/compare_trajectories.py 
 ```
 
+## Acknowledgments
+This work was supported by project 22HLT02 A4IM which has received funding from the European Partnership on Metrology, co-financed from the European Union’s Horizon Europe Research and Innovation Programme and by the Participating states.
 
